@@ -9,6 +9,9 @@ Add distance (and a simulated speed) to your Garmin `.fit` files for indoor bike
 
 🇫🇷 🇬🇧 🇩🇪 🇪🇸 — the page is available in French, English, German and Spanish.
 
+<sup>This project is not affiliated with Garmin Ltd. or Strava, Inc. in any way. It is not endorsed by, sponsored by, or associated with Garmin or Strava. Garmin®, Garmin Connect™ and FIT™ are trademarks of Garmin Ltd. or its subsidiaries; Strava® is a trademark of Strava, Inc. All trademarks and service marks are the property of their respective owners. The use of any trade name or trademark is solely for identification and reference purposes and does not imply any association with the trademark holder. The software is provided 'as is' without any warranties, express or implied. Always keep a copy of your original .fit file and use the modified files at your own risk.</sup>
+
+
 ## Usage
 
 1. In Garmin Connect, open the activity → ⚙ → **Export Original** (a `.zip` containing the `.fit`).
