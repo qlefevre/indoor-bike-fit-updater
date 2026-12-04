@@ -1,6 +1,6 @@
 # indoor-bike-fit-updater
 
-https://qlefevre.github.io/indoor-bike-fit-updater/
+[Add distance to your indoor bike activity](https://qlefevre.github.io/indoor-bike-fit-updater/)
 
 Add distance (and a simulated speed) to your Garmin `.fit` files for indoor bike workouts. Simple, fast, compatible with Strava.
 100 % in the browser: no server, no upload, no dependency.
