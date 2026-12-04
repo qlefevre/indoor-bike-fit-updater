@@ -34,15 +34,6 @@ In both modes nothing is added while the timer is paused.
 - `index.html` — the page
 - `fit-rewriter.js` — FIT binary rewriter (plain script, also usable from Node with `require`)
 - `i18n.js` — translations
-- `test/verify.mjs` — checks the output with the official [Garmin FIT JavaScript SDK](https://github.com/garmin/fit-javascript-sdk) (`garmin-fit-javascript-sdk/`, used for tests only)
 - `spec/` — sample original file and a reference corrected file
 
-## Tests
 
-```
-node test/verify.mjs [file.fit] [km]
-```
-
-## Publish on GitHub Pages
-
-The site is then available at `https://qlefevre.github.io/indoor-bike-fit-updater/`.
